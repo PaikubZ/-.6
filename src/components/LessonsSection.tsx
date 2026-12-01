@@ -62,7 +62,8 @@ export const LessonsSection: React.FC<LessonsSectionProps> = ({
   const unitsTerm2 = [
     { number: 'all', title: 'ทั้งหมด (ภาคปลาย)' },
     { number: 1, title: 'หน่วยที่ 1: การแก้ปัญหาอย่างเป็นระบบ & ผังงาน' },
-    { number: 2, title: 'หน่วยที่ 2: Flowchart & AI Music Generation' }
+    { number: 2, title: 'หน่วยที่ 2: Flowchart & AI Music Generation' },
+    { number: 3, title: 'หน่วยที่ 3: รู้เท่าทันสื่อ & การใช้ ICT อย่างปลอดภัย' }
   ];
 
   const unitsTerm1 = [

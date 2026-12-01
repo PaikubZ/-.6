@@ -97,7 +97,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                 กิจกรรมประจำสัปดาห์ ภาคปลาย
               </h1>
               <div className="inline-block mt-2 px-3.5 py-1 bg-amber-400 text-amber-950 font-bold rounded-xl text-sm sm:text-base shadow-sm">
-                ❄️ สัปดาห์ที่ 3 (16 - 20 พฤศจิกายน 2569)
+                ❄️ สัปดาห์ที่ 5 (30 พฤศจิกายน - 4 ธันวาคม 2569)
               </div>
             </div>
 
@@ -108,7 +108,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   1
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  ทบทวนโครงสร้างผังงาน (Flowchart) ทั้ง 3 รูปแบบ ผ่านเกมตอบคำถาม "Quiz Time!" จำนวน 5 ข้อ
+                  สำรวจบทบาทของเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) รอบตัวในชีวิตประจำวัน ทั้งด้านการสื่อสาร การเรียนรู้ ความบันเทิง และการใช้จ่าย
                 </p>
               </div>
 
@@ -117,7 +117,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   2
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  ฝึกเขียนผังงานดิจิทัลบน app.diagrams.net และทำชิ้นงานปฏิบัติ "ตู้กดเครื่องดื่มอัตโนมัติ" (เก็บคะแนนทักษะ 7 คะแนน)
+                  เรียนรู้ทักษะการ "รู้เท่าทันสื่อ" (การมีสติก่อนเชื่อและก่อนทำ) พร้อมเช็กลิสต์ 10 ข้อมูลส่วนตัวที่ไม่ควรโพสต์ลงโซเชียลมีเดีย
                 </p>
               </div>
 
@@ -126,7 +126,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   3
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  เรียนรู้โครงสร้างท่อนเพลง ([Intro] - [Outro]) และใช้ Gemini แต่งเนื้อเพลงภาษาไทยตามหลัก "คาถา 3 กล่องวิเศษ" และกฎ 4 ข้อ
+                  ฝึกใช้หลัก "3 เกราะป้องกันง่าย ๆ" (เอ๊ะ! สงสัยไว้ก่อน – เช็ก! ให้ชัวร์ – ใช้! อย่างสร้างสรรค์) เพื่อคัดกรองข่าวปลอมและกลลวงออนไลน์
                 </p>
               </div>
 
@@ -135,7 +135,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   4
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  สร้างสไตล์เพลง (Styles) และรสนิยมเพลง (My Taste) ผ่านเว็บแอปสร้างศิลปิน AI เพื่อผลิตเพลงบน Suno AI (เก็บคะแนนทักษะ 10 คะแนน)
+                  วิเคราะห์สถานการณ์จำลองและวิธีรับมือภัยไซเบอร์ใกล้ตัว ทั้ง SMS หลอกลวงและสายโทรเข้าแอบอ้าง (Call Center) พร้อมปูพื้นฐาน พ.ร.บ. คอมพิวเตอร์
                 </p>
               </div>
             </div>
@@ -145,13 +145,13 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
               <button
                 onClick={() =>
                   onOpenLessonDetails
-                    ? onOpenLessonDetails('lesson-term2-3')
+                    ? onOpenLessonDetails('lesson-term2-5')
                     : onNavigate('lessons')
                 }
                 className="px-5 py-2.5 bg-amber-400 hover:bg-amber-300 active:scale-95 text-amber-950 font-extrabold text-xs sm:text-sm rounded-xl shadow-md transition-all flex items-center gap-2 cursor-pointer"
               >
                 <BookOpen className="w-4 h-4" />
-                <span>ดูบทเรียนสัปดาห์ที่ 3</span>
+                <span>ดูบทเรียนสัปดาห์ที่ 5</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
@@ -170,13 +170,13 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   />
                 </div>
                 <div className="inline-block bg-amber-400 text-amber-950 text-xs font-black px-3 py-1 rounded-full mb-2 uppercase tracking-wider shadow-sm">
-                  🎅 สัปดาห์ที่ 3 ภาคปลาย
+                  🎅 สัปดาห์ที่ 5 ภาคปลาย
                 </div>
                 <h3 className="text-lg font-bold text-white mb-1">
-                  "ออกแบบผังงาน &amp; ปั้นเพลงด้วย AI!"
+                  "รู้เท่าทันสื่อ &amp; ใช้ ICT อย่างปลอดภัย!"
                 </h3>
                 <p className="text-xs text-amber-100">
-                  ฝึกวาด Flowchart บน Diagrams.net และสวมบทบาทโปรดิวเซอร์สร้างเพลงดิจิทัลด้วย Gemini และ Suno AI 🎵🚀
+                  สร้างเกราะป้องกันภัยไซเบอร์ รู้ทัน SMS หลอกลวง แก๊งคอลเซ็นเตอร์ และ 10 ข้อมูลต้องห้ามบนโซเชียล 🛡️📱
                 </p>
               </div>
             </div>
@@ -342,7 +342,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
               <button
                 onClick={() =>
                   onOpenLessonDetails
-                    ? onOpenLessonDetails('lesson-term2-3')
+                    ? onOpenLessonDetails('lesson-term2-5')
                     : onNavigate('lessons')
                 }
                 className="px-4 py-1.5 bg-red-600 hover:bg-red-700 active:scale-95 text-white text-xs font-bold rounded-full shadow-xs transition flex items-center gap-1.5 cursor-pointer"
