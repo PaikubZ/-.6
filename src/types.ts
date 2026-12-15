@@ -44,6 +44,7 @@ export interface Lesson {
   homeworkDue?: string;
   homeworkList?: LessonResourceLink[];
   studyTools?: LessonResourceLink[];
+  importantNotice?: string;
   scoreWeight?: string;
   downloadUrl?: string;
   pdfUrl?: string;

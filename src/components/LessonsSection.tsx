@@ -63,7 +63,8 @@ export const LessonsSection: React.FC<LessonsSectionProps> = ({
     { number: 'all', title: 'ทั้งหมด (ภาคปลาย)' },
     { number: 1, title: 'หน่วยที่ 1: การแก้ปัญหาอย่างเป็นระบบ & ผังงาน' },
     { number: 2, title: 'หน่วยที่ 2: Flowchart & AI Music Generation' },
-    { number: 3, title: 'หน่วยที่ 3: รู้เท่าทันสื่อ & การใช้ ICT อย่างปลอดภัย' }
+    { number: 3, title: 'หน่วยที่ 3: รู้เท่าทันสื่อ & การใช้ ICT อย่างปลอดภัย' },
+    { number: 4, title: 'หน่วยที่ 4: แนวคิดเชิงคำนวณ & CS Unplugged' }
   ];
 
   const unitsTerm1 = [
@@ -312,7 +313,7 @@ export const LessonsSection: React.FC<LessonsSectionProps> = ({
                       <div className="pt-2 space-y-1.5 bg-amber-50/70 p-3 rounded-2xl border border-amber-200/80">
                         <div className="flex items-center gap-1.5 text-xs text-amber-900 font-extrabold">
                           <Clock className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-                          <span>กำหนดการ / ส่งงาน:</span>
+                          <span>กำหนดการ / ส่งงาน &amp; ประกาศสำคัญ:</span>
                         </div>
                         <ul className="space-y-1 pl-5 list-disc text-xs text-amber-950 font-medium">
                           {lesson.homeworkList.map((item, idx) => (
@@ -331,6 +332,12 @@ export const LessonsSection: React.FC<LessonsSectionProps> = ({
                             </li>
                           ))}
                         </ul>
+                      </div>
+                    )}
+
+                    {lesson.importantNotice && (
+                      <div className="p-3 rounded-2xl bg-red-50 border border-red-200 text-xs text-red-900 font-bold leading-relaxed">
+                        📌 {lesson.importantNotice}
                       </div>
                     )}
 

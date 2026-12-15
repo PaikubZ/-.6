@@ -97,7 +97,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                 กิจกรรมประจำสัปดาห์ ภาคปลาย
               </h1>
               <div className="inline-block mt-2 px-3.5 py-1 bg-amber-400 text-amber-950 font-bold rounded-xl text-sm sm:text-base shadow-sm">
-                ❄️ สัปดาห์ที่ 5 (30 พฤศจิกายน - 4 ธันวาคม 2569)
+                ❄️ สัปดาห์ที่ 6 (7 - 11 ธันวาคม 2569)
               </div>
             </div>
 
@@ -108,7 +108,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   1
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  สำรวจบทบาทของเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) รอบตัวในชีวิตประจำวัน ทั้งด้านการสื่อสาร การเรียนรู้ ความบันเทิง และการใช้จ่าย
+                  เล่นเกมทดสอบความคิด "Picture Detective" (จับผิดภาพและอนุกรมตัวเลข) และ "Item Filter" (กรองเลือกไอเทมจำเป็น) เพื่อปูพื้นฐานการคิดเชิงคำนวณ
                 </p>
               </div>
 
@@ -117,7 +117,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   2
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  เรียนรู้ทักษะการ "รู้เท่าทันสื่อ" (การมีสติก่อนเชื่อและก่อนทำ) พร้อมเช็กลิสต์ 10 ข้อมูลส่วนตัวที่ไม่ควรโพสต์ลงโซเชียลมีเดีย
+                  เรียนรู้ 4 องค์ประกอบหลักของแนวคิดเชิงคำนวณ (Decomposition, Pattern Recognition, Abstraction, Algorithm) ผ่านตัวอย่างใกล้ตัวและบอร์ดเกมยอดนิยม
                 </p>
               </div>
 
@@ -126,7 +126,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   3
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  ฝึกใช้หลัก "3 เกราะป้องกันง่าย ๆ" (เอ๊ะ! สงสัยไว้ก่อน – เช็ก! ให้ชัวร์ – ใช้! อย่างสร้างสรรค์) เพื่อคัดกรองข่าวปลอมและกลลวงออนไลน์
+                  ทำความรู้จักการเรียนรู้แบบ CS Unplugged (วิทยาการคอมพิวเตอร์แบบถอดปลั๊ก) ที่ฝึกทักษะการคิดวิเคราะห์โดยไม่ใช้คอมพิวเตอร์
                 </p>
               </div>
 
@@ -135,7 +135,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   4
                 </span>
                 <p className="text-xs sm:text-sm text-white font-medium leading-relaxed">
-                  วิเคราะห์สถานการณ์จำลองและวิธีรับมือภัยไซเบอร์ใกล้ตัว ทั้ง SMS หลอกลวงและสายโทรเข้าแอบอ้าง (Call Center) พร้อมปูพื้นฐาน พ.ร.บ. คอมพิวเตอร์
+                  ปฏิบัติใบงาน CS Unplugged เก็บ 10 คะแนน: ถอดรหัสภาพพิกเซลลับ (Atbash Cipher + Cumulative RLE) และเขียนรหัสลูกศรนำทาง "ภารกิจช่วยน้องเมอร์รี่"
                 </p>
               </div>
             </div>
@@ -145,13 +145,13 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
               <button
                 onClick={() =>
                   onOpenLessonDetails
-                    ? onOpenLessonDetails('lesson-term2-5')
+                    ? onOpenLessonDetails('lesson-term2-6')
                     : onNavigate('lessons')
                 }
                 className="px-5 py-2.5 bg-amber-400 hover:bg-amber-300 active:scale-95 text-amber-950 font-extrabold text-xs sm:text-sm rounded-xl shadow-md transition-all flex items-center gap-2 cursor-pointer"
               >
                 <BookOpen className="w-4 h-4" />
-                <span>ดูบทเรียนสัปดาห์ที่ 5</span>
+                <span>ดูบทเรียนสัปดาห์ที่ 6</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
@@ -170,13 +170,13 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
                   />
                 </div>
                 <div className="inline-block bg-amber-400 text-amber-950 text-xs font-black px-3 py-1 rounded-full mb-2 uppercase tracking-wider shadow-sm">
-                  🎅 สัปดาห์ที่ 5 ภาคปลาย
+                  🎅 สัปดาห์ที่ 6 ภาคปลาย
                 </div>
                 <h3 className="text-lg font-bold text-white mb-1">
-                  "รู้เท่าทันสื่อ &amp; ใช้ ICT อย่างปลอดภัย!"
+                  "ตะลุยโลก CS Unplugged &amp; แนวคิดเชิงคำนวณ!"
                 </h3>
                 <p className="text-xs text-amber-100">
-                  สร้างเกราะป้องกันภัยไซเบอร์ รู้ทัน SMS หลอกลวง แก๊งคอลเซ็นเตอร์ และ 10 ข้อมูลต้องห้ามบนโซเชียล 🛡️📱
+                  ฝึกคิดอย่างเป็นระบบผ่านบอร์ดเกม พร้อมถอดรหัสภาพพิกเซลลับและวางแผนอัลกอริทึมด้วยดินสอแท่งเดียว 🧩✏️
                 </p>
               </div>
             </div>
@@ -342,7 +342,7 @@ export const HomeSection: React.FC<HomeSectionProps> = ({ onNavigate, onOpenLess
               <button
                 onClick={() =>
                   onOpenLessonDetails
-                    ? onOpenLessonDetails('lesson-term2-5')
+                    ? onOpenLessonDetails('lesson-term2-6')
                     : onNavigate('lessons')
                 }
                 className="px-4 py-1.5 bg-red-600 hover:bg-red-700 active:scale-95 text-white text-xs font-bold rounded-full shadow-xs transition flex items-center gap-1.5 cursor-pointer"
