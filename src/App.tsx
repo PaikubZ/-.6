@@ -5,6 +5,7 @@ import { HomeSection } from './components/HomeSection';
 import { LessonsSection } from './components/LessonsSection';
 import { GamesSection } from './components/GamesSection';
 import { GallerySection } from './components/GallerySection';
+import { BebrasSection } from './components/BebrasSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { PdfViewerModal } from './components/PdfViewerModal';
@@ -63,6 +64,10 @@ export default function App() {
 
         {currentTab === 'gallery' && (
           <GallerySection />
+        )}
+
+        {currentTab === 'bebras' && (
+          <BebrasSection />
         )}
 
         {currentTab === 'contact' && (

@@ -70,6 +70,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </li>
               <li>
                 <button
+                  onClick={() => onNavigate('bebras')}
+                  className="hover:text-amber-300 transition flex items-center gap-1"
+                >
+                  <span>🏆 ใบประกาศ Bebras 2026</span>
+                </button>
+              </li>
+              <li>
+                <button
                   onClick={() => onNavigate('contact')}
                   className="hover:text-amber-300 transition flex items-center gap-1"
                 >

@@ -1,4 +1,4 @@
-export type PageTab = 'home' | 'lessons' | 'games' | 'gallery' | 'contact';
+export type PageTab = 'home' | 'lessons' | 'games' | 'gallery' | 'bebras' | 'contact';
 
 export type AnnouncementCategory = 'การบ้าน' | 'วันสอบ' | 'กิจกรรม' | 'บทเรียนใหม่' | 'ประกาศทั่วไป';
 
@@ -128,4 +128,11 @@ export interface ContactMessageForm {
   topic: string;
   message: string;
   parentEmailOrLine?: string;
+}
+
+export interface BebrasCertificate {
+  room: string;
+  no: string;
+  name: string;
+  url: string;
 }

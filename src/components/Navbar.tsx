@@ -10,7 +10,8 @@ import {
   Menu,
   X,
   Sparkles,
-  Laptop
+  Laptop,
+  Award
 } from 'lucide-react';
 import { SantaHatSvg } from './ChristmasDecorations';
 
@@ -51,6 +52,13 @@ export const Navbar: React.FC<NavbarProps> = ({
       icon: Palette,
       badge: 'ป.6',
       badgeColor: 'bg-emerald-600 text-white'
+    },
+    {
+      tab: 'bebras',
+      label: 'ใบประกาศ Bebras 2026',
+      icon: Award,
+      badge: 'ใหม่',
+      badgeColor: 'bg-orange-500 text-white'
     },
     {
       tab: 'contact',
@@ -100,14 +108,14 @@ export const Navbar: React.FC<NavbarProps> = ({
                   วิชาเทคโนโลยี
                 </span>
               </div>
-              <p className="text-[10px] text-slate-500 font-medium truncate max-w-[280px] sm:max-w-none">
+              <p className="text-[10px] text-slate-500 font-medium truncate max-w-[220px] sm:max-w-[280px] xl:max-w-[210px] 2xl:max-w-none">
                 โรงเรียนสาธิตแห่งมหาวิทยาลัยเกษตรศาสตร์ ศูนย์วิจัยและพัฒนาการศึกษา
               </p>
             </div>
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1.5 xl:gap-2">
+          <nav className="hidden xl:flex items-center gap-1.5">
             {navItems.map((item) => {
               const Icon = item.icon;
               const isActive = currentTab === item.tab;
@@ -115,17 +123,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                 <button
                   key={item.tab}
                   onClick={() => handleSelectTab(item.tab)}
-                  className={`relative flex items-center gap-2 px-3.5 py-2.5 rounded-2xl font-bold text-sm transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`relative flex items-center gap-1.5 px-2.5 2xl:px-3 py-2.5 rounded-2xl font-bold text-xs 2xl:text-sm transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
                       ? 'bg-red-600 text-white shadow-md shadow-red-200 scale-102'
                       : 'text-slate-700 hover:text-red-700 hover:bg-red-50'
                   }`}
                 >
-                  <Icon className={`w-4 h-4 ${isActive ? 'text-amber-300' : 'text-emerald-700 group-hover:text-red-600'}`} />
+                  <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-amber-300' : 'text-emerald-700 group-hover:text-red-600'}`} />
                   <span>{item.label}</span>
                   {item.badge && (
                     <span
-                      className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded-full ${
+                      className={`hidden 2xl:inline-flex text-[10px] font-extrabold px-1.5 py-0.5 rounded-full ${
                         isActive ? 'bg-amber-400 text-amber-950' : item.badgeColor || 'bg-slate-200 text-slate-700'
                       }`}
                     >
@@ -138,7 +146,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </nav>
 
           {/* Mobile menu trigger */}
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-2 xl:hidden">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2.5 rounded-xl bg-red-50 border border-red-200 text-red-700 hover:bg-red-100 transition"
@@ -152,7 +160,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       {/* Mobile Menu Dropdown */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white border-b-2 border-red-200 px-4 pt-3 pb-6 space-y-2 shadow-xl animate-fade-in">
+        <div className="xl:hidden bg-white border-b-2 border-red-200 px-4 pt-3 pb-6 space-y-2 shadow-xl animate-fade-in">
           <div className="text-xs font-bold text-emerald-700 px-2 uppercase tracking-wider mb-1">
             🎄 เมนูวิชาเทคโนโลยี ป.6
           </div>
