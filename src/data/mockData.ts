@@ -1,6 +1,22 @@
 import { Announcement, Lesson, GameItem, StudentWork, TeacherItem, ShowcaseProject } from '../types';
 
-export const ANNOUNCEMENTS: Announcement[] = [];
+export const ANNOUNCEMENTS: Announcement[] = [
+  {
+    id: 'camp-shanghai-hangzhou-2570',
+    title: 'โครงการ AI & Robotics Youth Camp : Shanghai–Hangzhou',
+    date: '26 - 31 มี.ค. 2570',
+    category: 'กิจกรรม',
+    categoryColor: 'bg-orange-500 text-white',
+    summary:
+      'เปิดโลก AI และวิทยาการหุ่นยนต์เปลี่ยนโลก (เซี่ยงไฮ้ - หางโจว) 6 วัน 5 คืน รับรองหลักสูตรโดยคณาจารย์ สจล. (KMITL) พร้อมใบประกาศนียบัตร 3 ใบ',
+    content:
+      'BEYOND SKILL (by Be Amazing Edutainment) ร่วมกับสถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (สจล. / KMITL) เชิญชวนนักเรียนเข้าร่วมค่ายเรียนรู้ต่างประเทศ Shanghai–Hangzhou AI & Robotics Quest ระหว่างวันที่ 26–31 มีนาคม 2570 ราคา 69,000 บาท (รวมตั๋วเครื่องบิน ที่พัก 4 ดาว อาหาร กิจกรรม และประกันการเดินทาง)',
+    dueDate: '26 - 31 มีนาคม 2570',
+    isImportant: true,
+    pdfUrl: 'https://drive.google.com/file/d/15ShF0XpU5HHeQoV6BxFNnlmu8g6Dkj5W',
+    featuredVariant: 'camp-shanghai'
+  }
+];
 
 export const LESSONS: Lesson[] = [
   // ================= ภาคปลาย (Semester 2) =================

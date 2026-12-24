@@ -14,6 +14,8 @@ export interface Announcement {
   isImportant?: boolean;
   actionText?: string;
   actionTab?: PageTab;
+  pdfUrl?: string;
+  featuredVariant?: 'camp-shanghai';
 }
 
 export interface LessonResourceLink {
